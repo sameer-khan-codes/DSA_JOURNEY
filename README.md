@@ -214,6 +214,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0017-letter-combinations-of-a-phone-number](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0037-sudoku-solver) |
 | [0128-longest-consecutive-sequence](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0128-longest-consecutive-sequence) |
+| [0138-copy-list-with-random-pointer](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0160-intersection-of-two-linked-lists) |
@@ -361,6 +362,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0021-merge-two-sorted-lists](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0021-merge-two-sorted-lists) |
 | [0023-merge-k-sorted-lists](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0023-merge-k-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0025-reverse-nodes-in-k-group) |
+| [0138-copy-list-with-random-pointer](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0160-intersection-of-two-linked-lists) |
