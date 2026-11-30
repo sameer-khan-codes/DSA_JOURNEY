@@ -239,6 +239,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0050-powx-n](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0189-rotate-array) |
+| [0231-power-of-two](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0231-power-of-two) |
 | [0282-expression-add-operators](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0282-expression-add-operators) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1922-count-good-numbers](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1922-count-good-numbers) |
@@ -303,6 +304,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0025-reverse-nodes-in-k-group](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0025-reverse-nodes-in-k-group) |
 | [0050-powx-n](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0234-palindrome-linked-list) |
 | [1922-count-good-numbers](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1922-count-good-numbers) |
 ## Backtracking
@@ -324,6 +326,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | ------- |
 | [0078-subsets](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0090-subsets-ii) |
+| [0231-power-of-two](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0231-power-of-two) |
 ## Depth-First Search
 |  |
 | ------- |
