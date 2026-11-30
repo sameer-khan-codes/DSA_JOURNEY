@@ -176,6 +176,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0023-merge-k-sorted-lists) |
+| [0191-number-of-1-bits](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0191-number-of-1-bits) |
 | [0493-reverse-pairs](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0493-reverse-pairs) |
 ## Binary Indexed Tree
 |  |
@@ -326,6 +327,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | ------- |
 | [0078-subsets](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0090-subsets-ii) |
+| [0191-number-of-1-bits](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0231-power-of-two) |
 ## Depth-First Search
 |  |
