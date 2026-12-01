@@ -329,6 +329,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0090-subsets-ii](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0090-subsets-ii) |
 | [0191-number-of-1-bits](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0231-power-of-two) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Depth-First Search
 |  |
 | ------- |
