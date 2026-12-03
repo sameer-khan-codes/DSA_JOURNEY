@@ -123,6 +123,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0162-find-peak-element](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0189-rotate-array) |
 | [0216-combination-sum-iii](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0216-combination-sum-iii) |
+| [0260-single-number-iii](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0260-single-number-iii) |
 | [0410-split-array-largest-sum](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0540-single-element-in-a-sorted-array) |
@@ -333,6 +334,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0137-single-number-ii](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0231-power-of-two) |
+| [0260-single-number-iii](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0260-single-number-iii) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Depth-First Search
 |  |
