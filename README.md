@@ -151,6 +151,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0234-palindrome-linked-list](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [3884-first-matching-character-from-both-ends](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
@@ -279,6 +280,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3884-first-matching-character-from-both-ends](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
