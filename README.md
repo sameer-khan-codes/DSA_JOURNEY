@@ -110,6 +110,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0040-combination-sum-ii](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0055-jump-game) |
+| [0057-insert-interval](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0057-insert-interval) |
 | [0074-search-a-2d-matrix](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0079-word-search) |
