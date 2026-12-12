@@ -139,6 +139,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1901-find-a-peak-element-ii](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1901-find-a-peak-element-ii) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3364-minimum-positive-sum-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -155,12 +156,14 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0234-palindrome-linked-list](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0088-merge-sorted-array) |
 | [0435-non-overlapping-intervals](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0435-non-overlapping-intervals) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Binary Search
 |  |
 | ------- |
@@ -239,6 +242,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0410-split-array-largest-sum](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0560-subarray-sum-equals-k) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3364-minimum-positive-sum-subarray](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3364-minimum-positive-sum-subarray) |
 ## Union-Find
 |  |
@@ -269,6 +273,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0435-non-overlapping-intervals](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0678-valid-parenthesis-string) |
 | [0860-lemonade-change](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0860-lemonade-change) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Matrix
 |  |
 | ------- |
@@ -415,6 +420,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0023-merge-k-sorted-lists) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Tournament Sort
 |  |
 | ------- |
