@@ -134,6 +134,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0704-binary-search](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0704-binary-search) |
 | [0860-lemonade-change](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0875-koko-eating-bananas) |
+| [0904-fruit-into-baskets](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0904-fruit-into-baskets) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -236,6 +237,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0142-linked-list-cycle-ii](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0160-intersection-of-two-linked-lists) |
 | [0560-subarray-sum-equals-k](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0560-subarray-sum-equals-k) |
+| [0904-fruit-into-baskets](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0904-fruit-into-baskets) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Prefix Sum
 |  |
@@ -381,6 +383,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 ## Sliding Window
 |  |
 | ------- |
+| [0904-fruit-into-baskets](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0904-fruit-into-baskets) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [3364-minimum-positive-sum-subarray](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3364-minimum-positive-sum-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
