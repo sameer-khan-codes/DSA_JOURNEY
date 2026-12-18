@@ -231,6 +231,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0013-roman-to-integer](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0037-sudoku-solver) |
+| [0076-minimum-window-substring](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0128-longest-consecutive-sequence) |
 | [0138-copy-list-with-random-pointer](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0141-linked-list-cycle) |
@@ -293,6 +294,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0013-roman-to-integer](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0022-generate-parentheses) |
+| [0076-minimum-window-substring](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0079-word-search) |
 | [0282-expression-add-operators](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0282-expression-add-operators) |
 | [0678-valid-parenthesis-string](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0678-valid-parenthesis-string) |
@@ -383,6 +385,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 ## Sliding Window
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0076-minimum-window-substring) |
 | [0904-fruit-into-baskets](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0904-fruit-into-baskets) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [3364-minimum-positive-sum-subarray](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3364-minimum-positive-sum-subarray) |
