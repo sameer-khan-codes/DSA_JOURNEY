@@ -239,6 +239,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0160-intersection-of-two-linked-lists](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0160-intersection-of-two-linked-lists) |
 | [0560-subarray-sum-equals-k](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0904-fruit-into-baskets) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Prefix Sum
 |  |
@@ -299,6 +300,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0282-expression-add-operators](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0282-expression-add-operators) |
 | [0678-valid-parenthesis-string](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1021-remove-outermost-parentheses) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1844-replace-all-digits-with-characters](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1844-replace-all-digits-with-characters) |
@@ -387,6 +389,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | ------- |
 | [0076-minimum-window-substring](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0076-minimum-window-substring) |
 | [0904-fruit-into-baskets](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0904-fruit-into-baskets) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [3364-minimum-positive-sum-subarray](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3364-minimum-positive-sum-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
