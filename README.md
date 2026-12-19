@@ -141,6 +141,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1901-find-a-peak-element-ii](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1901-find-a-peak-element-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3364-minimum-positive-sum-subarray) |
@@ -157,6 +158,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0189-rotate-array](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0876-middle-of-the-linked-list) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3884-first-matching-character-from-both-ends) |
@@ -304,6 +306,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1844-replace-all-digits-with-characters](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
