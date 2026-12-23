@@ -300,6 +300,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0008-string-to-integer-atoi](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0020-valid-parentheses](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0022-generate-parentheses) |
 | [0076-minimum-window-substring](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0079-word-search) |
@@ -318,6 +319,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0020-valid-parentheses) |
 | [0225-implement-stack-using-queues](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0234-palindrome-linked-list) |
@@ -328,6 +330,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0022-generate-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1021-remove-outermost-parentheses) |
