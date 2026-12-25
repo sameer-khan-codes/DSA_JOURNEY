@@ -136,6 +136,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0860-lemonade-change](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0904-fruit-into-baskets) |
+| [0930-binary-subarrays-with-sum](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0992-subarrays-with-k-different-integers) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -243,6 +244,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0160-intersection-of-two-linked-lists](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0160-intersection-of-two-linked-lists) |
 | [0560-subarray-sum-equals-k](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0904-fruit-into-baskets) |
+| [0930-binary-subarrays-with-sum](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0992-subarrays-with-k-different-integers) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1781-sum-of-beauty-of-all-substrings) |
@@ -251,6 +253,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0560-subarray-sum-equals-k) |
+| [0930-binary-subarrays-with-sum](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0930-binary-subarrays-with-sum) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
@@ -404,6 +407,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | ------- |
 | [0076-minimum-window-substring](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0076-minimum-window-substring) |
 | [0904-fruit-into-baskets](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0904-fruit-into-baskets) |
+| [0930-binary-subarrays-with-sum](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0992-subarrays-with-k-different-integers) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
