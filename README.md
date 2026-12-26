@@ -149,6 +149,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3364-minimum-positive-sum-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3842-toggle-light-bulbs](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -171,6 +172,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0088-merge-sorted-array](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0088-merge-sorted-array) |
 | [0435-non-overlapping-intervals](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0435-non-overlapping-intervals) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+| [3842-toggle-light-bulbs](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -248,6 +250,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0992-subarrays-with-k-different-integers](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0992-subarrays-with-k-different-integers) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [3842-toggle-light-bulbs](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -444,6 +447,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3842-toggle-light-bulbs) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
