@@ -279,6 +279,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1922-count-good-numbers](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1922-count-good-numbers) |
 | [3360-stone-removal-game](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3894-traffic-signal-color) |
 ## Newton's Method
 |  |
 | ------- |
@@ -323,6 +324,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -451,6 +453,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3894-traffic-signal-color) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
