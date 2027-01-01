@@ -184,6 +184,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0278-first-bad-version) |
 | [0410-split-array-largest-sum](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0540-single-element-in-a-sorted-array) |
@@ -477,4 +478,8 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0232-implement-queue-using-stacks) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
