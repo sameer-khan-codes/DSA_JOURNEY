@@ -289,6 +289,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | ------- |
 | [0055-jump-game](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0055-jump-game) |
 | [0135-candy](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0135-candy) |
+| [0402-remove-k-digits](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0678-valid-parenthesis-string) |
@@ -313,6 +314,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0076-minimum-window-substring](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0079-word-search) |
 | [0282-expression-add-operators](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0282-expression-add-operators) |
+| [0402-remove-k-digits](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0402-remove-k-digits) |
 | [0678-valid-parenthesis-string](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1021-remove-outermost-parentheses) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -332,6 +334,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 | [0225-implement-stack-using-queues](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0234-palindrome-linked-list) |
+| [0402-remove-k-digits](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0402-remove-k-digits) |
 | [0503-next-greater-element-ii](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/1021-remove-outermost-parentheses) |
@@ -423,6 +426,7 @@ I believe that consistent practice, patience, and learning from mistakes are ess
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0402-remove-k-digits) |
 | [0503-next-greater-element-ii](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/0503-next-greater-element-ii) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/sameer-khan-codes/DSA_JOURNEY/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
